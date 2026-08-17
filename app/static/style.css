@@ -1,0 +1,15 @@
+body{
+    background-color: magenta;
+    text-align: center;
+}
+
+.header {
+    padding: 20px;
+
+}
+.header a{
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 30px;
+    padding: 5px;
+}

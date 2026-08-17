@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>EDIT</title>
+</head>
+<body>
+<h4>Edit an employee here</h4>
+<form method ="POST" action="{{url_for('edit_employee', id=employee.id)}}">
+    <input type="text" name="employee_id" value="{{employee.employee_id}}">
+    <input type="text" name="name"  value="{{employee.name}}" >
+    <input type="text" name="department"  value="{{employee.department}}">
+    <input type="text" name="salary"   value="{{employee.salary}}">
+    <button type="submit" value="submit">Update</button>
+</form>
+<a href="{{url_for('dashboard')}}">Back to the List</a>
+</body>
+</html>

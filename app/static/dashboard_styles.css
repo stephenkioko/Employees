@@ -1,0 +1,34 @@
+body{
+
+    text-align: center;
+
+}
+.add-btn{
+    background-color: blue;
+    padding: 5px;
+    color: white;
+    cursor: pointer;
+}
+table{
+    width: 60%;
+    margin : 30px;
+    margin-left: 80px;
+    }
+
+th, td{
+    border: 1px solid blue;
+     padding: 10px;
+}
+
+.edit-button, .delete-button{
+    padding: 5px;
+    border-radius: 5px;
+}
+.edit-button{
+    background-color: green;
+    text-decoration: none;
+}
+.delete-button{
+    background-color: red;
+    text-decoration: none;
+}
